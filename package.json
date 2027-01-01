@@ -16,7 +16,7 @@
 		"@types/node": "24.10.0",
 		"@w0s/oxlint-config": "1.0.9",
 		"@w0s/tsconfig": "3.2.2",
-		"concurrently": "10.0.7",
+		"concurrently": "10.1.0",
 		"oxfmt": "0.80.0",
 		"oxlint": "1.95.0",
 		"oxlint-tsgolint": "7.0.2008",
