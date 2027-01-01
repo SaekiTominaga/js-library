@@ -3,7 +3,7 @@ import type { NewlineSequence } from '../index.ts';
 /**
  * 改行コードを判定する
  *
- * @param text 判定対象の文字列
+ * @param text - 判定対象の文字列
  *
  * @returns 改行コード
  */
